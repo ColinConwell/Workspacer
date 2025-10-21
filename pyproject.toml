@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workspacer"
+version = "0.1.0"
+description = "Quick setup of workspaces for custom data science projects"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Developer", email = "developer@dev.com"}
+]
+requires-python = ">=3.8"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "pyyaml>=5.4",
+    "python-dotenv>=0.19",
+]
+
+[project.optional-dependencies]
+full = [
+    "torch>=1.9",
+    "pandas>=1.3",
+    "tqdm>=4.62",
+]
+dev = [
+    "mkdocs>=1.4",
+    "mkdocs-material>=9.0",
+    "mkdocstrings[python]>=0.20",
+    "build>=0.10",
+]
+
+[project.scripts]
+workspacer = "workspacer.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/colinconwell/Workspacer"
+Documentation = "https://colinconwell.github.io/Workspacer"
+Repository = "https://github.com/colinconwell/Workspacer"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["workspacer*"]
+exclude = ["tests*", "docs*"]
+
+[tool.setuptools.package-data]
+workspacer = ["sample_data/**/*"]
+

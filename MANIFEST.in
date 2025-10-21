@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include pyproject.toml
+include .workspace.example
+
+recursive-include docs *.md
+recursive-include workspacer *.txt *.yml *.yaml *.jpg *.png
+
+global-exclude *.pyc
+global-exclude __pycache__
+

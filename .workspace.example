@@ -1,0 +1,30 @@
+# Example workspace configuration
+# Copy this file to .workspace and customize for your project
+
+workspace_root: .
+
+paths:
+  # Data directories
+  data: ./data
+  raw_data: ./data/raw
+  processed_data: ./data/processed
+  
+  # Model directories
+  models: ./models
+  checkpoints: ./checkpoints
+  
+  # Code directories
+  src: ./src
+  notebooks: ./notebooks
+  scripts: ./scripts
+  
+  # Output directories
+  logs: ./logs
+  figures: ./figures
+  reports: ./reports
+
+# Specify paths that must exist (optional)
+required_paths:
+  - data
+  - models
+

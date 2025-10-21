@@ -1,0 +1,55 @@
+# Specifics
+.github
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+.cursorignore
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Local workspace configs
+.workspace.local
+*.local
+
+# Documentation builds
+site/
+docs/_build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+

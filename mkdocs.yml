@@ -1,0 +1,73 @@
+site_name: Workspacer Documentation
+site_description: Quick setup of workspaces for custom data science projects
+site_url: https://colinconwell.github.io/Workspacer
+
+repo_name: colinconwell/Workspacer
+repo_url: https://github.com/colinconwell/Workspacer
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            docstring_style: google
+            show_source: true
+            show_root_heading: true
+            show_root_full_path: false
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Configuration: configuration.md
+  - Examples: examples.md
+  - API Reference:
+    - Core:
+      - Config: api/core/config.md
+      - Paths: api/core/paths.md
+      - Validation: api/core/validation.md
+    - Utils:
+      - Settings: api/utils/settings.md
+      - Devices: api/utils/devices.md
+      - Archive: api/utils/archive.md
+      - Structure: api/utils/structure.md
+
